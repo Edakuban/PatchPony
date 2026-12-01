@@ -1,3 +1,8 @@
+# ⚠️ LEGACY / DEPRECATED
+
+This project is no longer maintained. 
+I no longer need this stack, as everything I want can now be done directly in Open WebUI using Open Terminal.
+
 # PatchPony
 
 ![PatchPony logo](https://github.com/Edakuban/PatchPony/blob/main/PatchPony-logo.png)
